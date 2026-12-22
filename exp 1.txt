@@ -1,0 +1,209 @@
+Microsoft Windows [Version 10.0.26300.10248]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Amulya>Ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::112:2f16:2e79:5fba%52
+   IPv4 Address. . . . . . . . . . . : 172.26.16.1
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::204c:2e15:bd86:9774%20
+   IPv4 Address. . . . . . . . . . . : 172.19.61.203
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::4818:498b:84fc:678a%13
+   IPv4 Address. . . . . . . . . . . : 192.168.137.1
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\Amulya>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-LV4CADUO
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-2E-7E-58
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::112:2f16:2e79:5fba%52(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.26.16.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 872420701
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-33-11-45-48-EA-62-99-B5-62
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek Gaming GbE Family Controller
+   Physical Address. . . . . . . . . : 48-EA-62-99-B5-62
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::204c:2e15:bd86:9774%20(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.61.203(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 22 December 2026 13:22:48
+   Lease Expires . . . . . . . . . . : 22 December 2026 14:55:07
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 122219106
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-33-11-45-48-EA-62-99-B5-62
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Wi-Fi 3:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #3
+   Physical Address. . . . . . . . . : 66-FF-9E-EF-78-E0
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::4818:498b:84fc:678a%13(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.137.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . :
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #4
+   Physical Address. . . . . . . . . : 62-FF-9E-EF-78-E0
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : 60-FF-9E-EF-78-E0
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 60-FF-9E-EF-78-E1
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+C:\Users\Amulya>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Amulya>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Amulya>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=15ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=15ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=15ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=14ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 14ms, Maximum = 15ms, Average = 14ms
+
+C:\Users\Amulya>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:101f::8a
+          2404:6800:4000:101f::71
+          2404:6800:4000:101f::8b
+          2404:6800:4000:101f::64
+          192.178.174.100
+          192.178.174.101
+          192.178.174.113
+          192.178.174.102
+          192.178.174.139
+          192.178.174.138
+
+
+C:\Users\Amulya>tracert google.com
+
+Tracing route to google.com [192.178.174.101]
+over a maximum of 30 hops:
+
+  1     1 ms    <1 ms    <1 ms  172.19.0.1
+  2     1 ms     1 ms     1 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3     *        *        1 ms  198.18.54.12
+  4     *        *        *     Request timed out.
+  5     *        *        *     Request timed out.
+  6     *        *        *     Request timed out.
+  7     *        *        *     Request timed out.
+  8    33 ms    32 ms    32 ms  142.250.174.44
+  9    24 ms    24 ms    24 ms  lcbomo-in-f101.1e100.net [192.178.174.101]
+
+Trace complete.
+
+C:\Users\Amulya>getmac
+
+Physical Address    Transport Name                                          
+=================== ==========================================================
+48-EA-62-99-B5-62   \Device\Tcpip_{FF812365-C9B5-40E6-8B00-7EF2BB19BD54}    
+60-FF-9E-EF-78-E1   Media disconnected                                      
+
+C:\Users\Amulya>
